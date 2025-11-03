@@ -1,0 +1,12 @@
+html{
+background-image: url(images/2-square-tile.gif);
+background-attachment: fixed;
+}
+
+.column{
+background-color:rgb(245, 186, 39);
+border-style: solid;
+border-color:rgb(255, 157, 0);
+border-width: 5px;
+margin-top: 20px;
+}

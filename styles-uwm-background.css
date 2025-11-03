@@ -1,0 +1,23 @@
+body{
+background-color: gold;
+}
+
+.links{
+background-color: goldenrod;
+padding: 10px;
+margin-bottom: 40;
+}
+
+.footer-1{
+background-color: white;
+padding: 20px;
+margin-top: 0px;
+}
+
+.header{
+padding-bottom: 420px;
+padding-top: 20px;
+background-image: url(images/4-uwm-hero.jpg);
+background-position: center bottom;
+background-repeat: no-repeat;
+}

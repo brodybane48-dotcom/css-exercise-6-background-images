@@ -1,0 +1,21 @@
+body{
+background-color: rgb(246, 200, 114);
+}
+
+.column{
+background-color: wheat;
+padding-top: 5px;
+padding-bottom: 5px;
+}
+
+.site-id{
+background: rgba(255, 255, 255, 30%);
+text-align: center;
+margin: 0;
+padding: 20px;
+}
+
+.header{
+background-image: url(images/3-fruit.jpg);
+height: 300px;
+}
